@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 244" width="846" height="244" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img"><title>Browser, web platform, real-time server, database and external services</title><style>
+.flow { fill: none; stroke-width: 7; stroke-linecap: round; stroke-dasharray: 0 46; animation: flow 1.6s linear infinite }
+@keyframes flow { to { stroke-dashoffset: -46 } }
+@media (prefers-reduced-motion: reduce) { .flow { animation: none } }
+</style><path d="M186 112C240 112 240 50 300 50" fill="none" stroke="#d0d7de" stroke-width="2"/><path class="flow" d="M186 112C240 112 240 50 300 50" stroke="#d9480f" style="animation-delay:0s"/>
+<path d="M186 132C240 132 240 194 300 194" fill="none" stroke="#d0d7de" stroke-width="2"/><path class="flow" d="M186 132C240 132 240 194 300 194" stroke="#0f8a70" style="animation-delay:-0.4s"/>
+<path d="M540 50H650" fill="none" stroke="#d0d7de" stroke-width="2"/><path class="flow" d="M540 50H650" stroke="#d9480f" style="animation-delay:-0.7s"/>
+<path d="M540 66C600 66 590 178 650 178" fill="none" stroke="#d0d7de" stroke-width="2"/><path class="flow" d="M540 66C600 66 590 178 650 178" stroke="#d9480f" style="animation-delay:-0.2s"/>
+<path d="M540 202H650" fill="none" stroke="#d0d7de" stroke-width="2"/><path class="flow" d="M540 202H650" stroke="#0f8a70" style="animation-delay:-0.9s"/>
+<rect x="2" y="90" width="184" height="64" rx="10" fill="#ffffff" stroke="#d9480f" stroke-width="1.5"/><text x="94" y="118" font-size="16" fill="#1c2126" text-anchor="middle" font-weight="700">Browser</text><text x="94" y="138" font-size="13" fill="#5b6570" text-anchor="middle">TypeScript, React</text>
+<rect x="300" y="18" width="240" height="64" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/><text x="420" y="46" font-size="16" fill="#1c2126" text-anchor="middle" font-weight="700">Websites, stores, APIs</text><text x="420" y="66" font-size="13" fill="#5b6570" text-anchor="middle">PHP, Laravel, Node.js</text>
+<rect x="300" y="162" width="240" height="64" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/><text x="420" y="190" font-size="16" fill="#1c2126" text-anchor="middle" font-weight="700">Real-time server</text><text x="420" y="210" font-size="13" fill="#5b6570" text-anchor="middle">C#, Java, Rust</text>
+<rect x="650" y="18" width="194" height="64" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/><text x="747" y="46" font-size="16" fill="#1c2126" text-anchor="middle" font-weight="700">External services</text><text x="747" y="66" font-size="13" fill="#5b6570" text-anchor="middle">Payments, shipping, CRM</text>
+<rect x="650" y="162" width="194" height="64" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/><text x="747" y="190" font-size="16" fill="#1c2126" text-anchor="middle" font-weight="700">Database</text><text x="747" y="210" font-size="13" fill="#5b6570" text-anchor="middle">MariaDB, SQL Server</text>
+<text x="196" y="62" font-size="13" fill="#5b6570" >HTTPS</text>
+<text x="196" y="212" font-size="13" fill="#5b6570" >WebSocket</text></svg>
