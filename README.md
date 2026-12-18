@@ -9,16 +9,16 @@ I make websites, online stores and real-time web apps, and I run the servers beh
 
 ### What I do
 
-| | |
-|---|---|
-| **Websites** | Business sites, landing pages, custom web apps |
-| **E-commerce** | Catalog, cart, checkout, orders |
-| **API integrations** | Payments, shipping, CRMs, webhooks |
-| **Dashboards** | Admin panels and internal tools |
-| **Real-time apps** | WebSocket servers and the clients that talk to them |
-| **Virtualization** | Proxmox and VMware |
-| **Infrastructure** | Linux, networking, caching, DDoS protection |
-| **Performance** | Profiling and speeding up slow apps |
+<table>
+  <tr><td><b>Websites</b></td><td>Business sites, landing pages, custom web apps</td></tr>
+  <tr><td><b>E-commerce</b></td><td>Catalog, cart, checkout, orders</td></tr>
+  <tr><td><b>API integrations</b></td><td>Payments, shipping, CRMs, webhooks</td></tr>
+  <tr><td><b>Dashboards</b></td><td>Admin panels and internal tools</td></tr>
+  <tr><td><b>Real-time apps</b></td><td>WebSocket servers and the clients that talk to them</td></tr>
+  <tr><td><b>Virtualization</b></td><td>Proxmox and VMware</td></tr>
+  <tr><td><b>Infrastructure</b></td><td>Linux, networking, caching, DDoS protection</td></tr>
+  <tr><td><b>Performance</b></td><td>Profiling and speeding up slow apps</td></tr>
+</table>
 
 ### Typical setup
 
@@ -37,8 +37,8 @@ I make websites, online stores and real-time web apps, and I run the servers beh
 
 ### Education and certifications
 
-| | |
-|---|---|
-| **In progress** | Bachelor's degree in Computer Science and Cybersecurity (L-31, Italy) |
-| **Certification** | Google AI Specialist |
-| **Diploma** | Computer Science and Telecommunications, Italian technical high school |
+<table>
+  <tr><td><b>In progress</b></td><td>Bachelor's degree in Computer Science and Cybersecurity (L-31, Italy)</td></tr>
+  <tr><td><b>Certification</b></td><td>Google AI Specialist</td></tr>
+  <tr><td><b>Diploma</b></td><td>Computer Science and Telecommunications, Italian technical high school</td></tr>
+</table>
